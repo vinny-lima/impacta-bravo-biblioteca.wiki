@@ -8,3 +8,6 @@
 * Font Awesome: https://fontawesome.com/search?o=r&m=free
 * Select2: https://select2.org/getting-started/basic-usage
 * DataTables: https://datatables.net/manual/
+
+## Boas práticas
+* Commit Messages: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
